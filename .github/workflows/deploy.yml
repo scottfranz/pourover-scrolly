@@ -4,7 +4,7 @@ name: Build and deploy
 
 on:
   schedule:
-    - cron: '37 8 1 * *' # 1st of each month, 08:37 UTC
+    - cron: '37 8 * * 1' # every Monday, 08:37 UTC
   push:
     branches: [main]
   workflow_dispatch: # "Run workflow" button for an update on demand

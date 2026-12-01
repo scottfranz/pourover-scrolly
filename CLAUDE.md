@@ -31,6 +31,8 @@ weekly/monthly, so everything must rebuild from the sheet without hand edits.
 - Six bags at $0 → treated as gift/unknown price, excluded from price stats.
 - Three 40 g bags are sample bags (weight floor set to 20 g).
 - Two newest bags (Ginimao S-795, Gachatha) not yet rated.
+- Sheet columns Rest Days (planned rest → `rest_days_planned`), Frozen, Thawed (→ `frozen_date`, `thawed_date`)
+  were added Nov 2026; optional. A new unmapped column is a warning (ignored), not an error.
 - Scott logs bags via a form when bought; unopened bags have no roast date or rating: warning only
   (rest days null), kept in n_bags but the headline and beans use n_rated. Altitude ranges ("1600-1700") use the midpoint.
 
@@ -125,7 +127,7 @@ Maybe a timeline of bags opened. build.js merges producer/farm/region spellings 
 ## Live site (GitHub Pages)
 
 - Repo: https://github.com/scottfranz/pourover-scrolly (branch `main`); site: https://scottfranz.github.io/pourover-scrolly/
-- `.github/workflows/deploy.yml` runs on the 1st of each month (08:37 UTC), on every push to main,
+- `.github/workflows/deploy.yml` runs every Monday (08:37 UTC), on every push to main,
   and from the Actions tab ("Run workflow"): fetch sheet → strict build → commit `data/` → deploy.
 - A failed build deploys nothing; the last good site stays live and GitHub emails the repo owner.
 - Sheet link comes from the `SHEET_URL` repository secret; `sheet.config.json` is gitignored.

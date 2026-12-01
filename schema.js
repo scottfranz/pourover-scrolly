@@ -2,7 +2,7 @@
 // so the sheet can evolve without touching build logic.
 
 // Sheet header -> field name. Columns not listed here cause a build error
-// (schema drift), unless they're in IGNORED_COLUMNS.
+// (schema drift) is reported as a warning and the column is ignored, unless it's in IGNORED_COLUMNS.
 export const COLUMNS = {
   'Bag ID': 'bag_id', // optional; recommended — see README notes in chat
   'My Rating': 'rating',
@@ -25,9 +25,14 @@ export const COLUMNS = {
   'My Notes': 'my_notes',
   'Weight (grams)': 'weight_g',
   'Price I Paid': 'price_usd',
+  // Added to the sheet in Nov 2026; optional so older exports still build.
+  'Rest Days': 'rest_days_planned', // Scott's planned rest; actual rest is computed from the dates
+  'Frozen': 'frozen_date',
+  'Thawed': 'thawed_date',
 };
 
-export const REQUIRED_COLUMNS = Object.keys(COLUMNS).filter(c => c !== 'Bag ID');
+export const OPTIONAL_COLUMNS = ['Bag ID', 'Rest Days', 'Frozen', 'Thawed'];
+export const REQUIRED_COLUMNS = Object.keys(COLUMNS).filter(c => !OPTIONAL_COLUMNS.includes(c));
 
 // Spreadsheet-computed columns we recompute ourselves.
 export const IGNORED_COLUMNS = ['Price per cup (~250ml)'];

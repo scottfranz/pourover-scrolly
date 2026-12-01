@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-06T20:23:31.822Z",
-  "source": "data/raw/bags.csv",
+  "generated_at": "2026-12-01T16:15:15.787Z",
+  "source": "/tmp/claude-0/-home-user-pourover-scrolly/582fcae3-fef2-5c4a-980e-05d7212865ee/scratchpad/now.csv",
   "dose_g": 15,
-  "n_bags": 129,
-  "n_rated": 122,
+  "n_bags": 133,
+  "n_rated": 128,
   "n_roasters": 35,
   "n_home_roasts": 7,
   "n_countries": 15,
-  "n_varieties": 46,
+  "n_varieties": 47,
   "first_opened": "2024-07-13",
-  "last_opened": "2026-10-31",
+  "last_opened": "2026-11-30",
   "rating": {
-    "mean": 7.51,
+    "mean": 7.53,
     "median": 7.7,
     "q1": 7.3,
     "q3": 8.1,
     "min": 3,
-    "max": 8.9
+    "max": 9
   },
   "rest_days": {
     "median": 14
   },
   "price_per_cup": {
-    "median": 1.02
+    "median": 1.05
   },
   "by_process": {
     "Washed": {
-      "n": 78,
-      "mean": 7.71,
+      "n": 84,
+      "mean": 7.73,
       "median": 7.8
     },
     "Experimental": {
       "n": 22,
-      "mean": 7.04,
-      "median": 7.7
+      "mean": 7.02,
+      "median": 7.65
     },
     "Natural": {
       "n": 17,
@@ -53,18 +53,18 @@
       "median": 5
     },
     "Ethiopia": {
-      "n": 36,
-      "mean": 7.59,
+      "n": 37,
+      "mean": 7.6,
       "median": 7.7
     },
     "Colombia": {
-      "n": 38,
-      "mean": 7.48,
-      "median": 7.7
+      "n": 40,
+      "mean": 7.51,
+      "median": 7.8
     },
     "Kenya": {
       "n": 15,
-      "mean": 7.62,
+      "mean": 7.6,
       "median": 7.8
     },
     "Costa Rica": {
@@ -79,13 +79,13 @@
     },
     "Guatemala": {
       "n": 6,
-      "mean": 7.65,
+      "mean": 7.63,
       "median": 7.7
     },
     "Ecuador": {
-      "n": 8,
-      "mean": 7.86,
-      "median": 7.85
+      "n": 9,
+      "mean": 7.93,
+      "median": 8.1
     },
     "Rwanda": {
       "n": 3,
@@ -109,13 +109,18 @@
     },
     "India": {
       "n": 2,
-      "mean": 7.9,
-      "median": 7.9
+      "mean": 7.75,
+      "median": 7.75
     },
     "Mexico": {
       "n": 1,
       "mean": 7.9,
       "median": 7.9
+    },
+    "Panama": {
+      "n": 1,
+      "mean": 9,
+      "median": 9
     }
   },
   "by_roaster": {
@@ -136,7 +141,7 @@
     },
     "Regalia": {
       "n": 17,
-      "mean": 7.6,
+      "mean": 7.59,
       "median": 7.6
     },
     "Loveless": {
@@ -170,8 +175,8 @@
       "median": 8.5
     },
     "Subtext": {
-      "n": 13,
-      "mean": 8.12,
+      "n": 15,
+      "mean": 8.09,
       "median": 8.1
     },
     "Little Wolf": {
@@ -226,7 +231,7 @@
     },
     "Home roast": {
       "n": 7,
-      "mean": 6.97,
+      "mean": 6.94,
       "median": 7.7
     },
     "Heart": {
@@ -241,8 +246,8 @@
     },
     "Sweet Bloom": {
       "n": 3,
-      "mean": 8.27,
-      "median": 8.1
+      "mean": 8.3,
+      "median": 8.2
     },
     "Brandywine": {
       "n": 1,
@@ -260,9 +265,9 @@
       "median": 7.2
     },
     "Color": {
-      "n": 10,
+      "n": 11,
       "mean": 7.56,
-      "median": 7.65
+      "median": 7.6
     },
     "Hydrangea": {
       "n": 2,
@@ -281,13 +286,23 @@
     },
     "HEX": {
       "n": 5,
-      "mean": 8.2,
-      "median": 8.2
+      "mean": 8.06,
+      "median": 7.9
     },
     "Field Day": {
       "n": 2,
       "mean": 8.3,
       "median": 8.3
+    },
+    "Luna Coffee": {
+      "n": 1,
+      "mean": 7.9,
+      "median": 7.9
+    },
+    "Blendin Coffee Club": {
+      "n": 2,
+      "mean": 8.75,
+      "median": 8.75
     }
   },
   "by_variety": {
@@ -297,7 +312,7 @@
       "median": 7.4
     },
     "Ethiopian Landraces": {
-      "n": 25,
+      "n": 26,
       "mean": 7.75,
       "median": 7.8
     },
@@ -307,18 +322,18 @@
       "median": 7.35
     },
     "Pacamara": {
-      "n": 1,
-      "mean": 8.3,
-      "median": 8.3
+      "n": 2,
+      "mean": 8.2,
+      "median": 8.2
     },
     "Kenyan Landraces": {
       "n": 14,
-      "mean": 7.62,
+      "mean": 7.6,
       "median": 7.85
     },
     "Walega (74158)": {
       "n": 7,
-      "mean": 7.56,
+      "mean": 7.54,
       "median": 7.5
     },
     "Pink Bourbon": {
@@ -347,9 +362,9 @@
       "median": 7.75
     },
     "Gesha": {
-      "n": 7,
-      "mean": 7.71,
-      "median": 8.1
+      "n": 8,
+      "mean": 7.72,
+      "median": 8.05
     },
     "Caturra": {
       "n": 4,
@@ -438,8 +453,18 @@
     },
     "S-795": {
       "n": 1,
-      "mean": 7.8,
-      "median": 7.8
+      "mean": 7.5,
+      "median": 7.5
+    },
+    "Geisha": {
+      "n": 1,
+      "mean": 9,
+      "median": 9
+    },
+    "Sidra": {
+      "n": 1,
+      "mean": 8.5,
+      "median": 8.5
     }
   },
   "n_repeat_roasters": 22,
@@ -466,7 +491,7 @@
     },
     "2025-Q3": {
       "n": 14,
-      "mean": 7.68,
+      "mean": 7.67,
       "median": 7.55
     },
     "2025-Q4": {
@@ -487,18 +512,18 @@
     "2026-Q3": {
       "n": 11,
       "mean": 7.71,
-      "median": 7.8
+      "median": 7.9
     },
     "2026-Q4": {
-      "n": 6,
-      "mean": 8.15,
-      "median": 8.2
+      "n": 12,
+      "mean": 8.08,
+      "median": 8
     }
   },
   "funk_cliff": {
     "low": {
-      "n": 108,
-      "mean": 7.66,
+      "n": 113,
+      "mean": 7.68,
       "median": 7.7
     },
     "high": {
@@ -509,24 +534,24 @@
   },
   "correlations": {
     "price_per_g_vs_rating": {
-      "rho": 0.341,
-      "n": 116
-    },
-    "rest_days_vs_rating": {
-      "rho": -0.125,
+      "rho": 0.38,
       "n": 122
     },
+    "rest_days_vs_rating": {
+      "rho": -0.076,
+      "n": 128
+    },
     "funk_vs_rating": {
-      "rho": -0.257,
-      "n": 114
+      "rho": -0.264,
+      "n": 119
     },
     "development_vs_rating": {
-      "rho": -0.196,
-      "n": 114
+      "rho": -0.228,
+      "n": 119
     },
     "altitude_vs_rating": {
-      "rho": 0.152,
-      "n": 105
+      "rho": 0.11,
+      "n": 107
     }
   },
   "claims": [

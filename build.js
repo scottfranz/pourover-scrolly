@@ -54,6 +54,10 @@ function parseNum(s) {
   return Number.isFinite(n) ? { value: n } : { error: `"${s}" is not a number` };
 }
 
+// Optional columns: a bad value is a warning and becomes null, never a build failure.
+const optionalNumber = (s, field, warn) => { const p = parseNum(s); if (p.error) warn(field, p.error); return p.value ?? null; };
+const optionalDate = (s, field, warn) => { const p = parseDate(s); if (p.error) warn(field, p.error); return p.value ?? null; };
+
 const slug = s => (s ?? '').toLowerCase().normalize('NFKD')
   .replace(/[^\w\s-]/g, '').trim().replace(/[\s_-]+/g, '-').slice(0, 40);
 
@@ -71,7 +75,8 @@ const header = Object.keys(records[0]?.record ?? {});
 const missing = REQUIRED_COLUMNS.filter(c => !header.includes(c));
 const unknown = header.filter(c => !(c in COLUMNS) && !IGNORED_COLUMNS.includes(c));
 missing.forEach(c => report('error', 1, null, c, 'required column missing from sheet'));
-unknown.forEach(c => report('error', 1, null, c, 'unknown column — add it to schema.js COLUMNS or IGNORED_COLUMNS'));
+// A new sheet column shouldn't stop the monthly update: warn and ignore it until it's mapped in schema.js.
+unknown.forEach(c => report('warn', 1, null, c, 'new column, ignored — map it in schema.js COLUMNS or IGNORED_COLUMNS'));
 
 // ---------- rows ----------
 const bags = [];
@@ -178,6 +183,8 @@ for (const { record, info } of records) {
     rating: nums.rating,
     roast_date: rd.value ?? null, opened_date: od.value ?? null,
     opened_quarter: quarter(od.value), rest_days,
+    rest_days_planned: optionalNumber(r.rest_days_planned, 'rest_days_planned', warn),
+    frozen_date: optionalDate(r.frozen_date, 'frozen_date', warn), thawed_date: optionalDate(r.thawed_date, 'thawed_date', warn),
     weight_g: nums.weight_g,
     price_usd: price_known ? nums.price_usd : null, price_known,
     price_per_g: price_per_g && +price_per_g.toFixed(4),
