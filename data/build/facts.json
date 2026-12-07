@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-01T16:16:25.113Z",
+  "generated_at": "2026-12-07T22:07:04.812Z",
   "source": "data/raw/bags.csv",
   "dose_g": 15,
   "n_bags": 133,
-  "n_rated": 128,
+  "n_rated": 129,
   "n_roasters": 35,
   "n_home_roasts": 7,
   "n_countries": 15,
   "n_varieties": 47,
   "first_opened": "2024-07-13",
-  "last_opened": "2026-11-30",
+  "last_opened": "2026-12-02",
   "rating": {
-    "mean": 7.53,
+    "mean": 7.54,
     "median": 7.7,
     "q1": 7.3,
     "q3": 8.1,
@@ -26,8 +26,8 @@
   },
   "by_process": {
     "Washed": {
-      "n": 84,
-      "mean": 7.73,
+      "n": 85,
+      "mean": 7.74,
       "median": 7.8
     },
     "Experimental": {
@@ -53,13 +53,13 @@
       "median": 5
     },
     "Ethiopia": {
-      "n": 37,
-      "mean": 7.6,
+      "n": 38,
+      "mean": 7.61,
       "median": 7.7
     },
     "Colombia": {
       "n": 40,
-      "mean": 7.51,
+      "mean": 7.52,
       "median": 7.8
     },
     "Kenya": {
@@ -176,7 +176,7 @@
     },
     "Subtext": {
       "n": 15,
-      "mean": 8.09,
+      "mean": 8.12,
       "median": 8.1
     },
     "Little Wolf": {
@@ -295,9 +295,9 @@
       "median": 8.3
     },
     "Luna Coffee": {
-      "n": 1,
-      "mean": 7.9,
-      "median": 7.9
+      "n": 2,
+      "mean": 8,
+      "median": 8
     },
     "Blendin Coffee Club": {
       "n": 2,
@@ -312,8 +312,8 @@
       "median": 7.4
     },
     "Ethiopian Landraces": {
-      "n": 26,
-      "mean": 7.75,
+      "n": 27,
+      "mean": 7.76,
       "median": 7.8
     },
     "Multiple varieties": {
@@ -363,8 +363,8 @@
     },
     "Gesha": {
       "n": 8,
-      "mean": 7.72,
-      "median": 8.05
+      "mean": 7.77,
+      "median": 8.15
     },
     "Caturra": {
       "n": 4,
@@ -515,15 +515,15 @@
       "median": 7.9
     },
     "2026-Q4": {
-      "n": 12,
-      "mean": 8.08,
-      "median": 8
+      "n": 13,
+      "mean": 8.12,
+      "median": 8.1
     }
   },
   "funk_cliff": {
     "low": {
-      "n": 113,
-      "mean": 7.68,
+      "n": 114,
+      "mean": 7.69,
       "median": 7.7
     },
     "high": {
@@ -534,20 +534,20 @@
   },
   "correlations": {
     "price_per_g_vs_rating": {
-      "rho": 0.38,
-      "n": 122
+      "rho": 0.393,
+      "n": 123
     },
     "rest_days_vs_rating": {
-      "rho": -0.076,
-      "n": 128
+      "rho": -0.055,
+      "n": 129
     },
     "funk_vs_rating": {
-      "rho": -0.264,
-      "n": 119
+      "rho": -0.274,
+      "n": 120
     },
     "development_vs_rating": {
-      "rho": -0.228,
-      "n": 119
+      "rho": -0.243,
+      "n": 120
     },
     "altitude_vs_rating": {
       "rho": 0.11,
