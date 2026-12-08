@@ -61,7 +61,8 @@ weekly/monthly, so everything must rebuild from the sheet without hand edits.
   (side view, tall catch cup) and one bean per bag pours in → crank turns → catch cup tips, coarse grounds
   fall away and the fines become one dot per rated bag: a rating beeswarm (full stage width, d3 force
   collide, median tick; dot size = price per cup (sqrt scale, gifts hollow); the roaster/variety rows keep
-  price-as-size on a smaller scale (`rowPriceR`, max ≈ 0.3 × row height, capped 8 px / 6 px on phones); the legend size key follows the active scale) → the same dots
+  price-as-size on a smaller scale (`rowPriceR`, max ≈ 0.26 × row height, capped 7 px / 5 px on phones; the rating axis is inset by that cap so
+  dots never cover names or average labels); the legend size key follows the active scale) → the same dots
   re-sort into roaster rows (rating on x, tick = row average) → variety rows → dots drop into the V60.
   Bags listing several varieties can't be credited to one (Scott), so they form a "Multiple varieties"
   row/group (`MULTI_VARIETY`, also in facts.by_variety). Grind text: ZP6 dial 4.0–5.5 (`GRIND`, Scott's range).
@@ -71,7 +72,7 @@ weekly/monthly, so everything must rebuild from the sheet without hand edits.
   white, like the radar fills) with a solid outline in the full series color (Scott's preference).
   As they drop into the V60 the dots fade to coffee brown (`.fine-bed`) and the readout becomes the brew timer.
   Home-roast sentence includes Scott's note: two poor ratings were due to green bean quality. The roaster/variety
-  views are jittered strip plots (dot plots), not true beeswarms. Rows: n ≥ 3, sorted by average, the rest in Other (last).
+  views are jittered strip plots (dot plots), not true beeswarms. Rows: roasters n ≥ 2 (Scott's call), varieties n ≥ 3, sorted by average, the rest in Other (last).
   Roaster/variety sentences are generated from facts (`by_roaster`, `by_variety`, `n_repeat_roasters`).
 - Varieties are cleaned in schema.js (`VARIETY_ALIASES`, `NOT_A_VARIETY`; Heirloom Landraces → Ethiopian Landraces,
   Walega/74158 → "Walega (74158)", per Scott); split on "," and "&". `variety_group` (schema `varietyGroup`):

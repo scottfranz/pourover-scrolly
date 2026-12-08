@@ -426,15 +426,16 @@ function Intro(svg, tipEl) {
   const coarseSel = coarseG.selectAll('circle').data(coarse).join('circle').attr('class', 'grain-a').attr('r', d => d.r);
 
   // rows: groups with ≥ 3 bags, sorted by average rating, the rest lumped into one Other row (last)
-  const rowsOf = (items, key, otherLabel) => {
+  const rowsOf = (items, key, otherLabel, minN = 3) => {
     const counts = d3.rollup(items, v => v.length, key);
-    const rowName = it => counts.get(key(it)) >= 3 ? key(it) : otherLabel;
+    const rowName = it => counts.get(key(it)) >= minN ? key(it) : otherLabel;
     const rows = d3.groups(items, rowName).map(([name, v]) => ({ name, n: v.length, mean: d3.mean(v, it => it.b.rating), other: name === otherLabel }))
       .sort((a, b) => a.other - b.other || b.mean - a.mean);
     return { rows, rowName };
   };
   const fines = rated.map(b => ({ b, u: r1(), j: r1() - 0.5, br: Math.sqrt(r1()) * 135, bth: r1() * TAU, slot: contSlot(b) }));
-  const roasterRowsP = rowsOf(fines, f => f.b.roaster, 'Other roasters');
+  // Scott: roasters he's bought from twice get their own row; varieties keep the n ≥ 3 rule
+  const roasterRowsP = rowsOf(fines, f => f.b.roaster, 'Other roasters', 2);
   fines.forEach(f => { f.rRow = roasterRowsP.rowName(f); });
   // a bag that lists several varieties can't be split between them; it goes in the Multiple varieties row
   const withVariety = fines.filter(f => f.b.varieties.length);
@@ -487,9 +488,11 @@ function Intro(svg, tipEl) {
     P = toPx(40, -40 + GRINDER_DROP);
 
     // dot plots: one row per roaster / variety, rating along x, a tick at each row's average
-    const cw = Math.min(L.W - 8, 700), labelW = L.narrow ? 96 : 156, rightW = L.narrow ? 74 : 84;
+    const cw = Math.min(L.W - 8, 700), labelW = L.narrow ? 96 : 156, rightW = L.narrow ? 78 : 88;
     const left = L.cx - cw / 2, x0 = left + labelW + 10, x1 = left + cw - rightW;
-    rate.range([x0, x1]);
+    // inset by the largest row dot so dots at 3 or 9 never run into the names or the average labels
+    const ROW_R_MAX = L.narrow ? 5 : 7;
+    rate.range([x0 + ROW_R_MAX, x1 - ROW_R_MAX]);
     const stripLayout = rows => {
       const rowH = Math.min(34, (L.H - 60) / rows.length), top = L.cy - rowH * rows.length / 2 - 10;
       const idx = new Map(rows.map((r, i) => [r.name, i]));
@@ -497,7 +500,7 @@ function Intro(svg, tipEl) {
     };
     const lr = stripLayout(roasterRowsP.rows), lv = stripLayout(varietyRowsP.rows);
     // rows are short, so price-as-size gets its own smaller scale that keeps dots inside their row
-    rowPriceR.domain(priceR.domain()).range([0, Math.max(4, Math.min(Math.min(lr.rowH, lv.rowH) * 0.3, L.narrow ? 6 : 8))]);
+    rowPriceR.domain([0, d3.max(fines, d => d.b.price_per_cup)]).clamp(true).range([0, Math.max(3.5, Math.min(Math.min(lr.rowH, lv.rowH) * 0.26, ROW_R_MAX))]);
     fines.forEach(d => { d.rr = d.b.price_per_cup == null ? 2.2 : Math.max(1.8, rowPriceR(d.b.price_per_cup)); });
     drawRows(rowsR, roasterRowsP.rows, lr, ticksR);
     drawRows(rowsV, varietyRowsP.rows, lv, ticksV);
