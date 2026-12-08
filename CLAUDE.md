@@ -61,7 +61,7 @@ weekly/monthly, so everything must rebuild from the sheet without hand edits.
   (side view, tall catch cup) and one bean per bag pours in → crank turns → catch cup tips, coarse grounds
   fall away and the fines become one dot per rated bag: a rating beeswarm (full stage width, d3 force
   collide, median tick; dot size = price per cup (sqrt scale, gifts hollow); the roaster/variety rows keep
-  price-as-size on a smaller scale (`rowPriceR`, max ≈ 0.26 × row height, capped 7 px / 5 px on phones; the rating axis is inset by that cap so
+  price-as-size on a smaller scale (`rowPriceR`, max ≈ 0.26 × row height capped 7 px; phones 0.4 × row height capped 6.5 px; the rating axis is inset by that cap so
   dots never cover names or average labels); the legend size key follows the active scale) → the same dots
   re-sort into roaster rows (rating on x, tick = row average) → variety rows → dots drop into the V60.
   Bags listing several varieties can't be credited to one (Scott), so they form a "Multiple varieties"

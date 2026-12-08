@@ -491,7 +491,7 @@ function Intro(svg, tipEl) {
     const cw = Math.min(L.W - 8, 700), labelW = L.narrow ? 96 : 156, rightW = L.narrow ? 78 : 88;
     const left = L.cx - cw / 2, x0 = left + labelW + 10, x1 = left + cw - rightW;
     // inset by the largest row dot so dots at 3 or 9 never run into the names or the average labels
-    const ROW_R_MAX = L.narrow ? 5 : 7;
+    const ROW_R_MAX = L.narrow ? 6.5 : 7;
     rate.range([x0 + ROW_R_MAX, x1 - ROW_R_MAX]);
     const stripLayout = rows => {
       const rowH = Math.min(34, (L.H - 60) / rows.length), top = L.cy - rowH * rows.length / 2 - 10;
@@ -500,7 +500,7 @@ function Intro(svg, tipEl) {
     };
     const lr = stripLayout(roasterRowsP.rows), lv = stripLayout(varietyRowsP.rows);
     // rows are short, so price-as-size gets its own smaller scale that keeps dots inside their row
-    rowPriceR.domain([0, d3.max(fines, d => d.b.price_per_cup)]).clamp(true).range([0, Math.max(3.5, Math.min(Math.min(lr.rowH, lv.rowH) * 0.26, ROW_R_MAX))]);
+    rowPriceR.domain([0, d3.max(fines, d => d.b.price_per_cup)]).clamp(true).range([0, Math.max(3.5, Math.min(Math.min(lr.rowH, lv.rowH) * (L.narrow ? 0.4 : 0.26), ROW_R_MAX))]);
     fines.forEach(d => { d.rr = d.b.price_per_cup == null ? 2.2 : Math.max(1.8, rowPriceR(d.b.price_per_cup)); });
     drawRows(rowsR, roasterRowsP.rows, lr, ticksR);
     drawRows(rowsV, varietyRowsP.rows, lv, ticksV);
