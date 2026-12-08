@@ -3730,9 +3730,9 @@
  },
  {
   "bag_id": "2026-02-01-sweet-marias-ethiopia-uraga-raro-boda",
-  "roaster": "Sweet Maria's",
+  "roaster": "Home roast",
   "roaster_raw": "Sweet Maria's",
-  "home_roast": false,
+  "home_roast": true,
   "name": "Ethiopia Uraga Raro Boda",
   "countries": [
    "Ethiopia"
@@ -4505,9 +4505,9 @@
  },
  {
   "bag_id": "2026-06-14-sweet-marias-ethiopia-kayon-mountain-taaroo",
-  "roaster": "Sweet Maria's",
+  "roaster": "Home roast",
   "roaster_raw": "Sweet Maria's",
-  "home_roast": false,
+  "home_roast": true,
   "name": "Ethiopia Kayon Mountain Taaroo",
   "countries": [
    "Ethiopia"

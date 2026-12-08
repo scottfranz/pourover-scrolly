@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T19:27:50.967Z",
+  "generated_at": "2026-12-08T19:28:43.522Z",
   "source": "data/raw/bags.csv",
   "dose_g": 15,
   "n_bags": 133,
   "n_rated": 131,
-  "n_roasters": 35,
-  "n_home_roasts": 7,
+  "n_roasters": 34,
+  "n_home_roasts": 9,
   "n_countries": 15,
   "n_varieties": 47,
   "first_opened": "2024-07-13",
@@ -230,8 +230,8 @@
       "median": 7.7
     },
     "Home roast": {
-      "n": 7,
-      "mean": 6.94,
+      "n": 9,
+      "mean": 7.07,
       "median": 7.7
     },
     "Heart": {
@@ -278,11 +278,6 @@
       "n": 2,
       "mean": 7.8,
       "median": 7.8
-    },
-    "Sweet Maria's": {
-      "n": 2,
-      "mean": 7.5,
-      "median": 7.5
     },
     "HEX": {
       "n": 5,
@@ -467,7 +462,7 @@
       "median": 8.15
     }
   },
-  "n_repeat_roasters": 22,
+  "n_repeat_roasters": 21,
   "by_quarter": {
     "2024-Q3": {
       "n": 7,

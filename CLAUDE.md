@@ -28,6 +28,7 @@ weekly/monthly, so everything must rebuild from the sheet without hand edits.
 ## Known data issues in the current sheet
 
 - Roos Roast bag has no name (warning only).
+- Home roasts: roaster "Me - <supplier>" or "Sweet Maria's" (green supplier, per Scott) → roaster "Home roast".
 - Six bags at $0 → treated as gift/unknown price, excluded from price stats.
 - Three 40 g bags are sample bags (weight floor set to 20 g).
 - Two newest bags (Ginimao S-795, Gachatha) not yet rated.

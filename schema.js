@@ -77,8 +77,9 @@ export function processGroup(raw) {
 }
 export const PROCESS_GROUPS = ['Washed', 'Natural', 'Honey', 'Experimental'];
 
-// Roaster values beginning with "Me" are home roasts ("Me - Roastmasters").
-export const HOME_ROAST = /^me\b/i;
+// Home roasts: roaster values beginning with "Me" ("Me - Roastmasters"), plus green-coffee suppliers
+// logged without the "Me - " prefix (Scott: Sweet Maria's bags are home roasts).
+export const HOME_ROAST = /^me\b|^sweet maria'?s\b/i;
 
 // Variety spellings drift between roasters; map them to one name. Keys are lowercase.
 export const VARIETY_ALIASES = {
