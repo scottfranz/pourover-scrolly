@@ -602,9 +602,11 @@ function Intro(svg, tipEl) {
     if (g < 2) return `<div class="timer"><span>Coffee<b>${facts.dose_g} g</b></span><span>Grinder<b>1Zpresso ZP6</b></span><span>Dial<b>${GRIND}</b></span></div>`;
     if (g >= INTRO) return `<div class="timer"><span>Time<b>0:00</b></span><span>Water<b>0 g</b></span><span>Coffee<b>${facts.dose_g} g</b></span></div>`; // dots are brown grounds now
     const sr = g < 3.2 ? priceR : rowPriceR; // the swarm and the rows use different size scales
-    const sizeKey = g < INTRO ? `<span class="legend-item size-key"><svg width="${2 * sr(2) + 2 * sr(0.5) + 10}" height="${2 * sr(2) + 2}">` +
-      `<circle cx="${sr(0.5) + 1}" cy="${sr(2) + 1}" r="${sr(0.5)}"></circle><circle cx="${2 * sr(0.5) + 6 + sr(2)}" cy="${sr(2) + 1}" r="${sr(2)}"></circle></svg>` +
-      `<span class="label">$0.50 and $2.00 a cup</span></span>` : '';
+    // two reference circles: $0.50 and the priciest cup in the log, so the key covers the full range
+    const hi = d3.max(fines, f => f.b.price_per_cup), lo = 0.5;
+    const sizeKey = g < INTRO ? `<span class="legend-item size-key"><svg width="${2 * sr(hi) + 2 * sr(lo) + 10}" height="${2 * sr(hi) + 2}">` +
+      `<circle cx="${sr(lo) + 1}" cy="${sr(hi) + 1}" r="${sr(lo)}"></circle><circle cx="${2 * sr(lo) + 6 + sr(hi)}" cy="${sr(hi) + 1}" r="${sr(hi)}"></circle></svg>` +
+      `<span class="label">${d3.format('$.2f')(lo)} and ${d3.format('$.2f')(hi)} a cup</span></span>` : '';
     const present = [...new Set(fines.map(f => f.slot))].sort((a, b) => (a || 9) - (b || 9)); // neutral gray last
     return `<div class="legend">${present.map(s => `<span class="legend-item"><span class="swatch dot c-${s}"></span><span class="label">${s ? CONT_ORDER[s - 1] : 'Blend or unknown'}</span></span>`).join('')}${sizeKey}</div>`;
   }
