@@ -91,6 +91,7 @@ export const VARIETY_ALIASES = {
   'and other heirloom varieties': 'Ethiopian Landraces',
   'walega': 'Walega (74158)', // Scott: same selection
   '74158': 'Walega (74158)',
+  'geisha': 'Gesha', // same variety, two spellings
 };
 // Values that say "several/unknown" rather than naming a variety. Kept in variety_raw, left out of variety stats.
 export const NOT_A_VARIETY = /^(various|blend|field blend|typica varietals)$/i;

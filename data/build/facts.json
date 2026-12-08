@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:32:25.583Z",
+  "generated_at": "2026-12-08T19:33:16.415Z",
   "source": "data/raw/bags.csv",
   "dose_g": 15,
   "n_bags": 133,
@@ -7,7 +7,7 @@
   "n_roasters": 34,
   "n_home_roasts": 9,
   "n_countries": 15,
-  "n_varieties": 47,
+  "n_varieties": 46,
   "first_opened": "2024-07-13",
   "last_opened": "2026-12-08",
   "rating": {
@@ -357,9 +357,9 @@
       "median": 7.75
     },
     "Gesha": {
-      "n": 8,
-      "mean": 7.77,
-      "median": 8.15
+      "n": 9,
+      "mean": 7.91,
+      "median": 8.2
     },
     "Caturra": {
       "n": 4,
@@ -450,11 +450,6 @@
       "n": 1,
       "mean": 7.5,
       "median": 7.5
-    },
-    "Geisha": {
-      "n": 1,
-      "mean": 9,
-      "median": 9
     },
     "Sidra": {
       "n": 2,
