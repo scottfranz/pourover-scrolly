@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T22:07:04.812Z",
+  "generated_at": "2026-12-08T19:25:32.218Z",
   "source": "data/raw/bags.csv",
   "dose_g": 15,
   "n_bags": 133,
-  "n_rated": 129,
+  "n_rated": 131,
   "n_roasters": 35,
   "n_home_roasts": 7,
   "n_countries": 15,
   "n_varieties": 47,
   "first_opened": "2024-07-13",
-  "last_opened": "2026-12-02",
+  "last_opened": "2026-12-08",
   "rating": {
     "mean": 7.54,
     "median": 7.7,
@@ -19,14 +19,14 @@
     "max": 9
   },
   "rest_days": {
-    "median": 14
+    "median": 15
   },
   "price_per_cup": {
     "median": 1.05
   },
   "by_process": {
     "Washed": {
-      "n": 85,
+      "n": 87,
       "mean": 7.74,
       "median": 7.8
     },
@@ -58,9 +58,9 @@
       "median": 7.7
     },
     "Colombia": {
-      "n": 40,
-      "mean": 7.52,
-      "median": 7.8
+      "n": 41,
+      "mean": 7.51,
+      "median": 7.7
     },
     "Kenya": {
       "n": 15,
@@ -83,9 +83,9 @@
       "median": 7.7
     },
     "Ecuador": {
-      "n": 9,
-      "mean": 7.93,
-      "median": 8.1
+      "n": 10,
+      "mean": 7.92,
+      "median": 7.95
     },
     "Rwanda": {
       "n": 3,
@@ -140,7 +140,7 @@
       "median": 8.15
     },
     "Regalia": {
-      "n": 17,
+      "n": 19,
       "mean": 7.59,
       "median": 7.6
     },
@@ -317,9 +317,9 @@
       "median": 7.8
     },
     "Multiple varieties": {
-      "n": 8,
-      "mean": 7.34,
-      "median": 7.35
+      "n": 9,
+      "mean": 7.33,
+      "median": 7.3
     },
     "Pacamara": {
       "n": 2,
@@ -462,9 +462,9 @@
       "median": 9
     },
     "Sidra": {
-      "n": 1,
-      "mean": 8.5,
-      "median": 8.5
+      "n": 2,
+      "mean": 8.15,
+      "median": 8.15
     }
   },
   "n_repeat_roasters": 22,
@@ -515,15 +515,15 @@
       "median": 7.9
     },
     "2026-Q4": {
-      "n": 13,
-      "mean": 8.12,
+      "n": 15,
+      "mean": 8.04,
       "median": 8.1
     }
   },
   "funk_cliff": {
     "low": {
-      "n": 114,
-      "mean": 7.69,
+      "n": 116,
+      "mean": 7.68,
       "median": 7.7
     },
     "high": {
@@ -534,24 +534,24 @@
   },
   "correlations": {
     "price_per_g_vs_rating": {
-      "rho": 0.393,
-      "n": 123
+      "rho": 0.387,
+      "n": 125
     },
     "rest_days_vs_rating": {
-      "rho": -0.055,
-      "n": 129
+      "rho": -0.063,
+      "n": 131
     },
     "funk_vs_rating": {
       "rho": -0.274,
-      "n": 120
+      "n": 122
     },
     "development_vs_rating": {
-      "rho": -0.243,
-      "n": 120
+      "rho": -0.248,
+      "n": 122
     },
     "altitude_vs_rating": {
-      "rho": 0.11,
-      "n": 107
+      "rho": 0.115,
+      "n": 109
     }
   },
   "claims": [
