@@ -434,13 +434,13 @@ function Intro(svg, tipEl) {
     return { rows, rowName };
   };
   const fines = rated.map(b => ({ b, u: r1(), j: r1() - 0.5, br: Math.sqrt(r1()) * 135, bth: r1() * TAU, slot: contSlot(b) }));
-  // Scott: roasters he's bought from twice get their own row; varieties keep the n ≥ 3 rule
+  // Scott: roasters and varieties he's had at least twice get their own row
   const roasterRowsP = rowsOf(fines, f => f.b.roaster, 'Other roasters', 2);
   fines.forEach(f => { f.rRow = roasterRowsP.rowName(f); });
   // a bag that lists several varieties can't be split between them; it goes in the Multiple varieties row
   const withVariety = fines.filter(f => f.b.varieties.length);
   withVariety.forEach(f => { f.v = f.b.variety_group; });
-  const varietyRowsP = rowsOf(withVariety, f => f.v, 'Other varieties');
+  const varietyRowsP = rowsOf(withVariety, f => f.v, 'Other varieties', 2);
   varietyRowsP.rows.sort((a, b) => (a.other || a.name === MULTI) - (b.other || b.name === MULTI) || (a.name === MULTI) - (b.name === MULTI) || b.mean - a.mean);
   withVariety.forEach(f => { f.vRow = varietyRowsP.rowName(f); });
 

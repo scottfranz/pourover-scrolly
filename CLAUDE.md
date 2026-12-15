@@ -73,7 +73,7 @@ weekly/monthly, so everything must rebuild from the sheet without hand edits.
   white, like the radar fills) with a solid outline in the full series color (Scott's preference).
   As they drop into the V60 the dots fade to coffee brown (`.fine-bed`) and the readout becomes the brew timer.
   Home-roast sentence includes Scott's note: two poor ratings were due to green bean quality. The roaster/variety
-  views are jittered strip plots (dot plots), not true beeswarms. Rows: roasters n ≥ 2 (Scott's call), varieties n ≥ 3, sorted by average, the rest in Other (last).
+  views are jittered strip plots (dot plots), not true beeswarms. Rows: roasters and varieties n ≥ 2 (Scott's call), sorted by average, the rest in Other (last).
   Roaster/variety sentences are generated from facts (`by_roaster`, `by_variety`, `n_repeat_roasters`).
 - Varieties are cleaned in schema.js (`VARIETY_ALIASES`, `NOT_A_VARIETY`; Heirloom Landraces → Ethiopian Landraces,
   Walega/74158 → "Walega (74158)", Geisha → Gesha, per Scott); split on "," and "&". `variety_group` (schema `varietyGroup`):
