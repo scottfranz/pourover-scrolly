@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T19:33:27.840Z",
+  "generated_at": "2026-12-15T05:38:49.297Z",
   "source": "data/raw/bags.csv",
   "dose_g": 15,
-  "n_bags": 133,
+  "n_bags": 134,
   "n_rated": 131,
   "n_roasters": 34,
   "n_home_roasts": 9,
@@ -16,7 +16,7 @@
     "q1": 7.3,
     "q3": 8.1,
     "min": 3,
-    "max": 9
+    "max": 8.9
   },
   "rest_days": {
     "median": 15
@@ -27,7 +27,7 @@
   "by_process": {
     "Washed": {
       "n": 87,
-      "mean": 7.74,
+      "mean": 7.73,
       "median": 7.8
     },
     "Experimental": {
@@ -109,8 +109,8 @@
     },
     "India": {
       "n": 2,
-      "mean": 7.75,
-      "median": 7.75
+      "mean": 7.8,
+      "median": 7.8
     },
     "Mexico": {
       "n": 1,
@@ -119,8 +119,8 @@
     },
     "Panama": {
       "n": 1,
-      "mean": 9,
-      "median": 9
+      "mean": 8.9,
+      "median": 8.9
     }
   },
   "by_roaster": {
@@ -281,7 +281,7 @@
     },
     "HEX": {
       "n": 5,
-      "mean": 8.06,
+      "mean": 8.08,
       "median": 7.9
     },
     "Field Day": {
@@ -296,8 +296,8 @@
     },
     "Blendin Coffee Club": {
       "n": 2,
-      "mean": 8.75,
-      "median": 8.75
+      "mean": 8.7,
+      "median": 8.7
     }
   },
   "by_variety": {
@@ -358,7 +358,7 @@
     },
     "Gesha": {
       "n": 9,
-      "mean": 7.91,
+      "mean": 7.9,
       "median": 8.2
     },
     "Caturra": {
@@ -448,8 +448,8 @@
     },
     "S-795": {
       "n": 1,
-      "mean": 7.5,
-      "median": 7.5
+      "mean": 7.6,
+      "median": 7.6
     },
     "Sidra": {
       "n": 2,
@@ -512,7 +512,7 @@
   },
   "funk_cliff": {
     "low": {
-      "n": 116,
+      "n": 117,
       "mean": 7.68,
       "median": 7.7
     },
@@ -524,23 +524,23 @@
   },
   "correlations": {
     "price_per_g_vs_rating": {
-      "rho": 0.387,
+      "rho": 0.388,
       "n": 125
     },
     "rest_days_vs_rating": {
-      "rho": -0.063,
+      "rho": -0.062,
       "n": 131
     },
     "funk_vs_rating": {
-      "rho": -0.274,
-      "n": 122
+      "rho": -0.275,
+      "n": 123
     },
     "development_vs_rating": {
-      "rho": -0.248,
-      "n": 122
+      "rho": -0.237,
+      "n": 123
     },
     "altitude_vs_rating": {
-      "rho": 0.115,
+      "rho": 0.111,
       "n": 109
     }
   },
