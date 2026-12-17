@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:59:53.059Z",
+  "generated_at": "2026-12-17T15:53:31.676Z",
   "source": "data/raw/bags.csv",
   "dose_g": 15,
   "n_bags": 134,
@@ -7,7 +7,7 @@
   "n_roasters": 34,
   "n_home_roasts": 9,
   "n_countries": 15,
-  "n_varieties": 46,
+  "n_varieties": 45,
   "first_opened": "2024-07-13",
   "last_opened": "2026-12-08",
   "rating": {
@@ -351,10 +351,10 @@
       "mean": 7.7,
       "median": 7.7
     },
-    "Typica Mejorado": {
-      "n": 2,
-      "mean": 7.75,
-      "median": 7.75
+    "Mejorado": {
+      "n": 6,
+      "mean": 7.95,
+      "median": 8.1
     },
     "Gesha": {
       "n": 9,
@@ -375,11 +375,6 @@
       "n": 2,
       "mean": 5.55,
       "median": 5.55
-    },
-    "Mejorado": {
-      "n": 4,
-      "mean": 8.05,
-      "median": 8.1
     },
     "Chiroso": {
       "n": 6,

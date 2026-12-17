@@ -347,18 +347,22 @@ const f2 = v => v.toFixed(2);
 
 { // prose built from facts, so the wording follows the data
   const regulars = roasterRows.filter(r => !r.other && r.name !== 'Home roast' && r.n >= 5);
-  const best = d3.greatest(regulars, r => r.mean);
+  // Ties are real (e.g. two varieties both at 7.95), so name every row that shares the top average.
+  const leaders = rows => { const m = d3.max(rows, r => r.mean); return m == null ? [] : rows.filter(r => Math.abs(r.mean - m) < 0.005); };
+  const listNames = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`;
+  const nList = rs => rs.every(r => r.n === rs[0].n) ? `${rs[0].n}${rs.length > 1 ? ' each' : ''}` : rs.map(r => r.n).join(', ');
+  const bestR = leaders(regulars);
   const home = facts.by_roaster['Home roast'];
   document.getElementById('roaster-text').innerHTML =
     `I've bought from <span class="num">${facts.n_roasters}</span> roasters and gone back to <span class="num">${facts.n_repeat_roasters}</span> of them for another bag.` +
-    (best ? ` ${best.name} has my best average among roasters I've bought from at least five times: <span class="num">${f2(best.mean)}</span> over ${best.n} bags.` : '') +
+    (bestR.length ? ` ${listNames(bestR.map(r => r.name))} ${bestR.length > 1 ? 'share' : 'has'} my best average among roasters I've bought from at least five times: <span class="num">${f2(bestR[0].mean)}</span> over ${nList(bestR)} bags.` : '') +
     (home ? ` My own home roasts average <span class="num">${f2(home.mean)}</span> (n=${home.n}). I attribute two of the poor ratings to the quality of the green beans when I received them.` : '');
   const named = varietyRows.filter(r => !r.other && r.name !== MULTI);
   const most = named[0];
-  const top = d3.greatest(named.filter(r => r.n >= 4), r => r.mean);
+  const tops = leaders(named.filter(r => r.n >= 4)).filter(r => r !== most);
   document.getElementById('variety-text').innerHTML =
     `The variety I've bought most is ${most.name} (${most.n} bags). It averages <span class="num">${f2(most.mean)}</span>, ${most.mean < facts.rating.mean ? 'below' : 'above'} my overall average of <span class="num">${f2(facts.rating.mean)}</span>.` +
-    (top && top !== most ? ` ${top.name} has the highest average of any variety I've had at least four times: <span class="num">${f2(top.mean)}</span> (n=${top.n}).` : '');
+    (tops.length ? ` ${listNames(tops.map(r => r.name))} ${tops.length > 1 ? 'share' : 'has'} the highest average of any variety I've had at least four times: <span class="num">${f2(tops[0].mean)}</span> (n=${nList(tops)}).` : '');
 }
 
 function Intro(svg, tipEl) {

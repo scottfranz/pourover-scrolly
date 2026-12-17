@@ -755,9 +755,9 @@
   "harvest_year": null,
   "variety_raw": "Typica Mejorado",
   "varieties": [
-   "Typica Mejorado"
+   "Mejorado"
   ],
-  "variety_group": "Typica Mejorado",
+  "variety_group": "Mejorado",
   "altitude_m": 1500,
   "process": "Anaerobic Honey",
   "process_group": "Experimental",
@@ -3143,9 +3143,9 @@
   "harvest_year": 2025,
   "variety_raw": "Typica Mejorado",
   "varieties": [
-   "Typica Mejorado"
+   "Mejorado"
   ],
-  "variety_group": "Typica Mejorado",
+  "variety_group": "Mejorado",
   "altitude_m": 1850,
   "process": "Double Washed",
   "process_group": "Washed",
